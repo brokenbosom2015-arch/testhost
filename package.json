@@ -1,0 +1,26 @@
+{
+  "name": "edge-relay-service",
+  "version": "2.1.0",
+  "description": "High-performance edge computing middleware for distributed request handling",
+  "main": "api/index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "edge-computing",
+    "serverless",
+    "middleware",
+    "request-handler",
+    "vercel-functions"
+  ],
+  "author": "EdgeTech Solutions",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.x"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "vercel": "^33.0.0"
+  }
+}
